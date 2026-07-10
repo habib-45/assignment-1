@@ -240,13 +240,13 @@
 
 .form-main {
     margin: 0 auto;
-    padding: 30px;
+    padding: 25px 40px 10px 40px;
     text-align: left;
     border: 1px solid rgb(87, 112, 129);
     background: rgba(255, 255, 255, 0.084);
     backdrop-filter: blur(10px);
-    border-radius: 15px;
-    width: 500px;
+    border-radius: 20px;
+    width: 430px;
 }
 
 .form-main h2 {
@@ -260,7 +260,8 @@
 .form-main textarea::placeholder,
 .form-main input::placeholder {
     border: none;
-    margin-bottom: 20px;
+    padding-left: 5px;
+    margin-bottom: 10px;
     margin-top: 20px;
     background-color: transparent;
     color: rgb(206, 206, 206);
@@ -283,8 +284,8 @@
 .btn-3 {
     background-color: rgb(93, 93, 101);
     cursor: pointer;
-    padding: 10px 100px;
-    font-size: 20px;
+    padding: 5px 100px;
+    font-size: 17px;
     color: whitesmoke;
     border: none;
     border-radius: 15px;
@@ -292,7 +293,7 @@
 }
 
 .login p {
-    padding: 20px;
+    padding: 10px;
 }
 
 
