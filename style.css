@@ -1,0 +1,339 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+
+/* common class css style */
+
+
+.btn {
+    background-color: rgb(0, 0, 206);
+    cursor: pointer;
+    padding: 10px 25px;
+    font-size: 20px;
+    color: whitesmoke;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px 0 rgb(48, 48, 48);
+}
+
+.btn:hover {
+    background-color: rgb(78, 78, 188);
+    transition: .5s;
+}
+
+
+/* navegation section css style code */
+
+.contaner {
+    padding: 15px 115px;
+}
+
+.navegation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navegation-unorderlist {
+    display: flex;
+    gap: 24px;
+}
+
+.navegation-unorderlist a {
+    text-decoration: none;
+    font-size: 19px;
+    color: #000;
+    cursor: pointer;
+    align-items: center;
+}
+
+.navegation-unorderlist a:hover {
+    color: rgb(0, 98, 255);
+}
+
+
+
+/* header section css style code */
+
+
+.header-section {
+    text-align: center;
+    padding: 50px 0 40px 0;
+    color: aliceblue;
+    background-image: url(./assets/banner.jpg);
+    height: 500px;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.header-section h1 {
+    font-size: 60px;
+    font-weight: bold;
+    font-family: "Poppins", sans-serif;
+}
+
+.header-section p {
+    max-width: 700px;
+    font-size: 18px;
+    margin: 0 auto;
+}
+
+.header-section button {
+    margin: 140px auto;
+}
+
+
+/* speakers section css style code */
+
+.speakers {
+    margin: 50px 90px;
+    text-align: center;
+}
+
+.heading-speakers {
+    margin-bottom: 40px;
+    font-size: 40px;
+    font-weight: bold;
+}
+
+.card-group {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 30px;
+    max-width: 1154px;
+}
+
+.speakers-card {
+    /* border: 1px solid rgb(205, 205, 205); */
+    border-radius: 10px;
+    box-shadow: .5px .5px .5px .5px rgb(230, 230, 230);
+}
+
+.speakers-card img {
+    max-width: 525px;
+    padding: 0;
+    margin: 0;  
+}
+
+.card-text {
+    text-align: left;
+    padding: 25px;
+}
+
+.card-text h5 {
+    font-size: 12px;padding: 8px 0;
+    color: rgb(44, 44, 243);
+    font-family: "Open Sans", sans-serif;
+}
+
+.card-text h3 {
+    padding-bottom: 7px;
+}
+
+
+
+/* spot section css style code */
+
+
+.spot-section {
+    margin: 50px 90px;
+}
+
+.head-spot {
+    text-align: center;
+}
+
+.head-spot h3 {
+    font-size: 30px;
+}
+
+.head-spot p {
+    font-size: 11px;
+    padding: 3px;
+}
+
+.spot-card-group {
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 30px;
+}
+
+.card {
+    padding: 30px;
+    border: 1px solid rgb(228, 228, 228);
+    background-color: rgb(233, 235, 237);
+    border-radius: 10px;
+    width: 345px;
+}
+
+.card-h {
+    background-color: rgb(48, 56, 65);
+    color: aliceblue;
+}
+
+.card-head {
+    padding-bottom: 20px;
+}
+
+.card-head p {
+    color: rgb(114, 92, 92);
+}
+
+.card-body {
+    padding: 20px 0 0 15px;
+    height: 200px;
+    position: relative;
+}
+
+.card-body ul {
+    display: block;
+    row-gap: 20px;
+}
+.card-body ul li {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.two {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.tow-2 {
+    background-color: rgb(52, 125, 202);
+    cursor: pointer;
+    padding: 5px 45px;
+    font-size: 17px;
+    color: rgb(163, 165, 169);
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.btn-2 {
+    background-color: rgb(197, 197, 197);
+    cursor: pointer;
+    padding: 5px 45px;
+    font-size: 17px;
+    color: rgb(98, 134, 233);
+    border: none;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
+
+/* login/from section css style code */
+
+.registation {
+    margin: 50px 50px;
+    text-align: center;
+    background-image: url(./assets/login.jpg);
+    padding: 50px;
+    border-radius: 10px;
+}
+
+.form-main {
+    margin: 0 auto;
+    padding: 30px;
+    text-align: left;
+    border: 1px solid rgb(87, 112, 129);
+    background: rgba(255, 255, 255, 0.084);
+    backdrop-filter: blur(10px);
+    border-radius: 15px;
+    width: 500px;
+}
+
+.form-main h2 {
+    font-size: 40px;
+    font-weight: bold;
+}
+
+
+.form-main input,
+.form-main textarea,
+.form-main textarea::placeholder,
+.form-main input::placeholder {
+    border: none;
+    margin-bottom: 20px;
+    margin-top: 20px;
+    background-color: transparent;
+    color: rgb(206, 206, 206);
+}
+
+.form-main textarea:focus,
+.form-main input:focus {
+    border: none;
+    outline: none;
+}
+
+.form-main button {
+    margin: 0 auto;
+}
+
+.login {
+    text-align: center;
+}
+
+.btn-3 {
+    background-color: rgb(93, 93, 101);
+    cursor: pointer;
+    padding: 10px 100px;
+    font-size: 20px;
+    color: whitesmoke;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 5px 10px 0 rgb(48, 48, 48);
+}
+
+.login p {
+    padding: 20px;
+}
+
+
+
+
+
+/* footer section css style code */
+.footer-head {
+    display: flex;
+    justify-content: space-between;
+    padding: 30px 150px;
+    background-color: black;
+    color: white;
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon a {
+    
+    text-decoration: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    align-items: center;
+}
+
+.icon a i {
+    color: rgb(95, 98, 101);
+    cursor: pointer;
+}
+
+.footer-ancor {
+    display: flex;
+    gap: 20px;
+}
+
+.footer-ancor a {
+    color: rgb(189, 213, 234);
+    text-decoration: none;
+}
